@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Biniya!
+# 👋 Hi there, I'm Biniyam!
 
 Welcome to my GitHub! 😊  
 I'm a passionate web developer who loves building websites, learning new technologies, and solving real-world problems with code.
