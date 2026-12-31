@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Biniyam Wondimu
 
-**First-year (freshman) student at Hawassa University** 🇪🇹 — *.
+**First-year (freshman) student at Hawassa University** 🇪🇹 — .
 
 I'm learning to code by building small, practical tools with Python, Node.js and the web — and I'm sharing the journey in public as I go.
 
