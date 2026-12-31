@@ -1,7 +1,8 @@
 # 👋 Hi, I'm Biniyam Wondimu
 
-Math & Computer Science student at **Hawassa University** 🇪🇹  
-I build practical tools with Python, Node.js and the web — and I'm documenting my work in public every day.
+**First-year (freshman) student at Hawassa University** 🇪🇹 — studying *Mathematics for Natural Sciences*.
+
+I'm learning to code by building small, practical tools with Python, Node.js and the web — and I'm sharing the journey in public as I go.
 
 > *"I can do all things through Christ who strengthens me." — Philippians 4:13*
 
